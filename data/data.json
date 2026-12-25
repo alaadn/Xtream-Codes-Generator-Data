@@ -1,65 +1,65 @@
 {
     "data": [
         {    
-            "server": "http://cord-cutter.net:8080",
+            "server": "http://restream-live.realiptv.to:8080",
             "port": 8080,
-            "username": "everlast_isme",
-            "password": "everlast_isme@123"
+            "username": "ShaneHPrime",
+            "password": "RRDcM11SYT"
         },
         {
-            "server": "http://cord-cutter.net:8080",
+            "server": "http://restream-live.realiptv.to:8080",
             "port": 8080,
-            "username": "E15y6J",
-            "password": "110726"
+            "username": "DarrellG1",
+            "password": "DarrellG2"
         },
         {
-            "server": "http://cord-cutter.net:8080",
+            "server": "http://restream-live.realiptv.to:8080",
             "port": 8080,
-            "username": "silvanof",
-            "password": "280686"
+            "username": "atwoods55",
+            "password": "Suncatcher12"
         },
         { 
-            "server": "http://zerotv.eu:8080",
+            "server": "http://restream-live.realiptv.to:8080",
             "port": 8080,
-            "username": "5RoVId7kAw",
-            "password": "tpcODKu68j"
+            "username": "ferrante",
+            "password": "112694"
     
         },
         {
-            "server":"http://zerotv.eu:8080",
+            "server":"http://restream-live.realiptv.to:8080",
             "port": 8080,
-            "username": "aPT7fjCzjm",
-            "password": "nTsnd88rBV"
+            "username": "Jeffers21",
+            "password": "Grace4u1"
         },
         {
-            "server": "http://myultratv.com:8080",
+            "server": "http://restream-live.realiptv.to:8080",
             "port": 8080,
-           "username": "61936182",
-            "password": "19082023"
+           "username": "Aoil3858",
+            "password": "3859321845"
         },
         {
-            "server": "http://capitan.salami.dtwscesp1.top:8080",
+            "server": "http://restream-live.realiptv.to:8080",
             "port": 8080,
-            "username": "es8401756727989316",
-            "password": "b6d1c2cb36a4"
+            "username": "4646408",
+            "password": "5926747"
         },
         {
-            "server": "http://neojtrneotp.top:8080",
+            "server": "http://restream-live.realiptv.to:8080",
             "port": 8080,
-            "username": "191703089055131",
-            "password": "01703089055686"
+            "username": "4413582",
+            "password": "2465907"
         },
         {
-            "server": "http://neojtrneotp.top:8080",
+            "server": "http://restream-live.realiptv.to:8080",
             "port": 8080,
-            "username": "881708515658002",
-            "password": "e9fb635934ee"
+            "username": "nick7997",
+            "password": "77896345"
         }, 
          {
-            "server": "http://neojtrneotp.top:8080",
+            "server": "http://31.43.191.125:8080",
             "port": 8080,
-            "username": "40173789341922",
-            "password": "11740913390250"
+            "username": "VIP01191707897388004",
+            "password": "947624c017db"
         }
     ]
 }
